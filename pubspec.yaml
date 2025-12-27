@@ -1,0 +1,36 @@
+name: finper
+description: Control de finanzas personales, ingresos, gastos y ahorros con soporte multimoneda (USD, EUR, CUP, FCFA). Desarrollado por Mente y Bits.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  provider: ^6.1.1
+  intl: ^0.19.0
+  fl_chart: ^0.66.0
+  font_awesome_flutter: ^10.7.0
+  google_fonts: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/app_icon_v3.jpg"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon_v2.jpg
+    - assets/icon/developer_logo.jpg
